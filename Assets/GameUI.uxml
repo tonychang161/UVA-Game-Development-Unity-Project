@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="NPCDialogue" src="project://database/Assets/NPCDialogue.uxml?fileID=9197481963319205126&amp;guid=80e7b781eca244e4f9a83d12d972b917&amp;type=3#NPCDialogue" />
+    <ui:Instance template="NPCDialogue" name="NPCDialogue" style="position: absolute; top: 756px; left: 112px; right: 80px; bottom: 0;" />
+</ui:UXML>
